@@ -1,0 +1,9 @@
+{
+    "name": "virtualinput-test",
+    "tree": {
+        "$path": "src",
+        "Packages": {
+            "$path": "Packages"
+        }
+    }
+}
